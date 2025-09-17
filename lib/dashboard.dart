@@ -80,6 +80,7 @@ class DashboardState extends State<Dashboard> {
           ),
 
           SingleChildScrollView(
+            
             child: Column(
               children: [
                 Stack(
@@ -114,9 +115,11 @@ class DashboardState extends State<Dashboard> {
                     )
                   ],
                 )
+              
               ],
             ),
           )
+        
         ],
       ),
     );

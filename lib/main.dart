@@ -1,8 +1,5 @@
 import 'package:device_preview/device_preview.dart';
 import 'package:fitness/dashboard.dart';
-import 'package:fitness/dashboard2.dart';
-import 'package:fitness/demoClass2.dart';
-import 'package:fitness/loginPage.dart';
 import 'package:flutter/material.dart';
 
 void main() {
@@ -18,7 +15,8 @@ class MyApp extends StatelessWidget {
       useInheritedMediaQuery: true,
       builder: DevicePreview.appBuilder,
       // home: Dashboard(),
-      home: Loginpage(),
+      // home: Loginpage(),
+      home: Dashboard(),
       debugShowCheckedModeBanner: false,
     );
   }
